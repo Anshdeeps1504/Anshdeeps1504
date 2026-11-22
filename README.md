@@ -1,16 +1,39 @@
-## Hi there 👋
+# Hi, I'm Anshdeep Singh!
 
-<!--
-**Anshdeeps1504/Anshdeeps1504** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me
 
-Here are some ideas to get you started:
+- BCA AI & Data Science student at K.R. Mangalam University.
+- Currently learning Python, Linux, Git, and GitHub.
+- Interested in Artificial Intelligence, Machine Learning, and Data Science.
+- Passionate about programming and problem-solving.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Technical Skills
+
+| Category | Technologies |
+|---|---|
+| Languages | Python (Beginner), Bash |
+| Tools | Git, GitHub, VS Code, Linux |
+| Concepts | File Systems, Process Management, REST APIs, Markdown |
+| Learning | AI, Machine Learning, Data Science |
+
+## Featured Projects
+
+### CSE103 Lab – LAB 3
+
+- Git repository management and version control.
+- Branch management and merge conflict resolution.
+- API interaction and Markdown documentation.
+
+[View My LAB 3 Repository](https://github.com/AnshdeepS1504/cse103-lab-LAB3)
+
+## Currently Working On
+
+- Improving Python programming skills.
+- Practising Linux and shell scripting.
+- Building programming and data science projects.
+
+## Connect With Me
+
+- GitHub: https://github.com/AnshdeepS1504
+- LinkedIn: Add your LinkedIn URL here
+- Email: Add your college email here
