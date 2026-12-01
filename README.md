@@ -1,8 +1,8 @@
 # Hi, I'm Anshdeep Singh!
 
 ## About Me
-
-- BCA AI & Data Science student at K.R. Mangalam University.
+- BCA in Artificial Intelligence and Data Science at K.R. Mangalam University
+- expected graduation: 2029.
 - Currently learning Python, Linux, Git, and GitHub.
 - Interested in Artificial Intelligence, Machine Learning, and Data Science.
 - Passionate about programming and problem-solving.
@@ -35,5 +35,5 @@
 ## Connect With Me
 
 - GitHub: https://github.com/AnshdeepS1504
-- LinkedIn: Add your LinkedIn URL here
-- Email: Add your college email here
+- LinkedIn: https://www.linkedin.com/in/anshdeep-singh-4312a8412/
+- Email: anshdeeps1504@gmail.com
